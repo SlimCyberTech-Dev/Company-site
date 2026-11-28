@@ -82,7 +82,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "Transport",
-    heroImage: "/images/projects/nilego/ui-1.png",
+    heroImage: "/images/projects/nilego/1.png",
     gallery: [
       "/images/projects/nilego/ui-1.png",
       "/images/projects/nilego/ui-2.png",
@@ -103,7 +103,7 @@ const PROJECTS: Project[] = [
     status: "in-development",
     category: "Education",
     liveUrl: "https://schoolmanage.slimcybertech.com",
-    heroImage: "/images/projects/schoolmanage/ui-1.png",
+    heroImage: "/images/projects/schoolmanage/1.png",
     gallery: [
       "/images/projects/schoolmanage/ui-1.png",
       "/images/projects/schoolmanage/ui-2.png",
@@ -123,7 +123,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "Healthcare",
-    heroImage: "/images/projects/hospital-management-system/ui-1.png",
+    heroImage: "/images/projects/hospital-management-system/1.png",
     gallery: [
       "/images/projects/hospital-management-system/ui-1.png",
       "/images/projects/hospital-management-system/ui-2.png",
@@ -144,7 +144,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "Agriculture",
-    heroImage: "/images/projects/cucocare/ui-1.png",
+    heroImage: "/images/projects/cucocare/1.png",
     gallery: [
       "/images/projects/cucocare/ui-1.png",
       "/images/projects/cucocare/ui-2.png",
@@ -164,13 +164,13 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "Healthcare",
-    heroImage: "/images/projects/nileclinicplus/ui-1.png",
+    heroImage: "/images/projects/nileclinicplus/1.png",
     gallery: [
       "/images/projects/nileclinicplus/ui-1.png",
       "/images/projects/nileclinicplus/ui-2.png",
       "/images/projects/nileclinicplus/ui-3.png",
     ],
-    galleryCaptions: ["Front desk", "Consultation", "Next visit"],
+    galleryCaptions: ["Front desk", "Consultation", "Treatment", "Next visit"],
     imageAlt: "NileClinicPlus clinic management product still",
     summary:
       "A clinic management system for patients, visits, prescriptions, and billing. Front desk and consultation share the same visit record.",
@@ -184,7 +184,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "Safety",
-    heroImage: "/images/projects/afriresq/ui-1.png",
+    heroImage: "/images/projects/afriresq/1.png",
     gallery: [
       "/images/projects/afriresq/ui-1.png",
       "/images/projects/afriresq/ui-2.png",
@@ -204,7 +204,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "Cybersecurity",
-    heroImage: "/images/projects/cyberbook/ui-1.png",
+    heroImage: "/images/projects/cyberbook/1.png",
     gallery: [
       "/images/projects/cyberbook/ui-1.png",
       "/images/projects/cyberbook/ui-2.png",
@@ -224,7 +224,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "AI",
-    heroImage: "/images/projects/voxa-ai/ui-1.png",
+    heroImage: "/images/projects/voxa-ai/1.png",
     gallery: [
       "/images/projects/voxa-ai/ui-1.png",
       "/images/projects/voxa-ai/ui-2.png",
@@ -244,7 +244,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "Transport",
-    heroImage: "/images/projects/e-nilebus/ui-1.png",
+    heroImage: "/images/projects/e-nilebus/1.png",
     gallery: [
       "/images/projects/e-nilebus/ui-1.png",
       "/images/projects/e-nilebus/ui-2.png",
@@ -264,7 +264,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "in-development",
     category: "Finance",
-    heroImage: "/images/projects/cybersacco/ui-1.png",
+    heroImage: "/images/projects/cybersacco/1.png",
     gallery: [
       "/images/projects/cybersacco/ui-1.png",
       "/images/projects/cybersacco/ui-2.png",
@@ -284,7 +284,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "concept",
     category: "Web Apps",
-    heroImage: "/images/projects/e-commerce-platform/ui-1.png",
+    heroImage: "/images/projects/e-commerce-platform/1.png",
     gallery: [
       "/images/projects/e-commerce-platform/ui-1.png",
       "/images/projects/e-commerce-platform/ui-2.png",
@@ -305,7 +305,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "concept",
     category: "Consulting",
-    heroImage: "/images/projects/devops-pipeline-tool/ui-1.png",
+    heroImage: "/images/projects/devops-pipeline-tool/1.png",
     gallery: [
       "/images/projects/devops-pipeline-tool/ui-1.png",
       "/images/projects/devops-pipeline-tool/ui-2.png",
@@ -326,7 +326,7 @@ const PROJECTS: Project[] = [
     kind: "product",
     status: "concept",
     category: "Consulting",
-    heroImage: "/images/projects/corporate-website-redesign/ui-1.png",
+    heroImage: "/images/projects/corporate-website-redesign/1.png",
     gallery: [
       "/images/projects/corporate-website-redesign/ui-1.png",
       "/images/projects/corporate-website-redesign/ui-2.png",
